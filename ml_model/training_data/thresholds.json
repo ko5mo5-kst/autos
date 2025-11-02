@@ -1,0 +1,7 @@
+{
+  "detection_min_area_percent": 0.3,
+  "final_decision_threshold": 2.5,
+  "min_contour_area_ratio": 0.001,
+  "scratch_min_length_ratio": 0.015,
+  "deformation_min_area_ratio": 0.003
+}
